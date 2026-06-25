@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelola Menu - Laris Barokah</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="admin-body">
+
+<div class="admin-wrapper">
+    <header class="admin-header">
+        <div class="header-left">
+            <button class="hamburger" onclick="toggleSidebar()" type="button">☰</button>
+            <h1>Sistem Informasi Pemesanan UMKM Laris Barokah</h1>
+        </div>
+        <div class="header-right">
+            <div class="user-icon">👤</div>
+            <span>Admin</span>
+            <span>⌄</span>
+        </div>
+    </header>
+
+    <div class="admin-main">
+        <aside class="sidebar">
+            <a href="dashboard.html">🏠 <span>Dashboard</span></a>
+            <a href="menu.html" class="active">☰ <span>Kelola Menu</span></a>
+            <a href="pesanan.html">🛒 <span>Pesanan</span></a>
+            <a href="transaksi.html">💲 <span>Transaksi</span></a>
+            <a href="laporan.html">📄 <span>Laporan</span></a>
+            <a href="login.html">↪ <span>Logout</span></a>
+        </aside>
+
+        <main class="content">
+            <h2>KELOLA DATA MENU</h2>
+            <p class="subtitle">Tambah, ubah, dan hapus data menu.</p>
+
+            <section class="panel">
+                <div class="panel-title">Form Menu</div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Nama Menu</label>
+                        <input type="text" placeholder="Masukkan nama menu">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Harga (Rp)</label>
+                        <input type="number" placeholder="Masukkan harga">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Deskripsi</label>
+                        <textarea placeholder="Masukkan deskripsi menu"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Status Menu</label>
+                        <select>
+                            <option>Pilih status</option>
+                            <option>Tersedia</option>
+                            <option>Habis</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="button-row">
+                    <button class="btn btn-save">▣ SIMPAN</button>
+                    <button class="btn btn-edit">✎ EDIT</button>
+                    <button class="btn btn-delete">🗑 HAPUS</button>
+                </div>
+            </section>
+
+            <section class="panel">
+                <div class="panel-title">Daftar Menu</div>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nama Menu</th>
+                            <th>Harga (Rp)</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>01</td>
+                            <td>Nasi Goreng</td>
+                            <td>15.000</td>
+                            <td><span class="badge success">Tersedia</span></td>
+                            <td>
+                                <button class="mini-btn edit">✎</button>
+                                <button class="mini-btn delete">🗑</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>02</td>
+                            <td>Es Teh</td>
+                            <td>5.000</td>
+                            <td><span class="badge success">Tersedia</span></td>
+                            <td>
+                                <button class="mini-btn edit">✎</button>
+                                <button class="mini-btn delete">🗑</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+    <footer class="admin-footer">
+        <p>© 2026 Sistem Informasi Pemesanan UMKM Laris Barokah</p>
+        <p>Version 1.0</p>
+    </footer>
+</div>
+<script>
+function toggleSidebar() {
+    document.querySelector(".sidebar")
+        .classList.toggle("show-sidebar");
+}
+</script>
+</body>
+</html>

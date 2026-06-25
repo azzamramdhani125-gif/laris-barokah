@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Keuangan - Laris Barokah</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="admin-body">
+
+<div class="admin-wrapper">
+    <header class="admin-header">
+        <div class="header-left">
+            <button class="hamburger" onclick="toggleSidebar()" type="button">☰</button>
+            <h1>Sistem Informasi Pemesanan UMKM Laris Barokah</h1>
+        </div>
+        <div class="header-right">
+            <div class="user-icon">👤</div>
+            <span>Admin</span>
+            <span>⌄</span>
+        </div>
+    </header>
+
+    <div class="admin-main">
+        <aside class="sidebar">
+            <a href="dashboard.html">🏠 <span>Dashboard</span></a>
+            <a href="menu.html">☰ <span>Kelola Menu</span></a>
+            <a href="pesanan.html">🛒 <span>Pesanan</span></a>
+            <a href="transaksi.html">💲 <span>Transaksi</span></a>
+            <a href="laporan.html" class="active">📄 <span>Laporan</span></a>
+            <a href="login.html">↪ <span>Logout</span></a>
+        </aside>
+
+        <main class="content">
+            <h2>LAPORAN KEUANGAN</h2>
+            <p class="subtitle">Lihat ringkasan pendapatan, biaya, dan laba pada periode tertentu.</p>
+
+            <section class="panel">
+                <div class="panel-title">Filter Periode</div>
+
+                <div class="report-filter">
+                    <label>Periode</label>
+
+                    <input type="text" value="01/05/2026">
+                    <span>s/d</span>
+                    <input type="text" value="31/05/2026">
+
+                    <button class="btn btn-save">🔍 TAMPILKAN</button>
+                </div>
+            </section>
+
+            <section class="panel">
+                <div class="panel-title">Ringkasan Keuangan</div>
+
+                <div class="finance-list">
+                    <div class="finance-item">
+                        <div class="finance-icon green">↗</div>
+                        <span>Total Pendapatan</span>
+                        <strong class="green-text">Rp 5.000.000</strong>
+                    </div>
+
+                    <div class="finance-item">
+                        <div class="finance-icon red">↘</div>
+                        <span>Total Biaya</span>
+                        <strong class="red-text">Rp 2.000.000</strong>
+                    </div>
+
+                    <div class="finance-item">
+                        <div class="finance-icon blue">◔</div>
+                        <span>Total Laba</span>
+                        <strong class="blue-text">Rp 3.000.000</strong>
+                    </div>
+                </div>
+            </section>
+
+            <div class="center-button">
+                <button class="btn btn-save">🖨 CETAK LAPORAN</button>
+            </div>
+        </main>
+    </div>
+
+    <footer class="admin-footer">
+        <p>© 2026 Sistem Informasi Pemesanan UMKM Laris Barokah</p>
+        <p>Version 1.0</p>
+    </footer>
+</div>
+<script>
+function toggleSidebar() {
+    document.querySelector(".sidebar")
+        .classList.toggle("show-sidebar");
+}
+</script>
+</body>
+</html>

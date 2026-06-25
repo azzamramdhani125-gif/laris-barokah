@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laris Barokah - UMKM Kuliner</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="front-body">
+
+<header class="front-navbar">
+    <div class="front-logo">
+        <div class="front-logo-icon">🍱</div>
+        <div>
+            <h2>Laris Barokah</h2>
+            <p>UMKM Kuliner</p>
+        </div>
+    </div>
+
+    <button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav class="front-menu">
+        <a href="index.html" class="active">Beranda</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="menu-pelanggan.html">Menu</a>
+        <a href="cara-pemesanan.html">Cara Pemesanan</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <div class="front-actions">
+        <a href="login.html" class="front-btn-outline">👤 Login Admin</a>
+        <a href="cara-pemesanan.html" class="front-btn-green">🛒 Pesan Sekarang</a>
+    </div>
+</header>
+
+<section class="front-hero">
+    <div class="front-hero-text">
+        <span>LARIS BAROKAH</span>
+        <h1>Aneka Jajanan Pasar</h1>
+        <h3>Tradisi Rasa, Selalu Istimewa</h3>
+        <p>
+            Nikmati berbagai jajanan pasar dan bubur tradisional
+            yang dibuat dengan bahan pilihan dan cita rasa khas.
+        </p>
+
+        <div class="front-hero-buttons">
+            <a href="cara-pemesanan.html" class="front-btn-green">🛒 Pesan Sekarang</a>
+            <a href="menu-pelanggan.html" class="front-btn-outline">☰ Lihat Menu</a>
+        </div>
+
+        <div class="front-features">
+            <div>
+                <strong>🍃 Bahan Berkualitas</strong>
+                <p>Bahan segar dan pilihan setiap hari</p>
+            </div>
+            <div>
+                <strong>⏱ Pesanan Tepat Waktu</strong>
+                <p>Siap diambil sesuai jadwal pilihan</p>
+            </div>
+            <div>
+                <strong>🛡 Higienis & Terjaga</strong>
+                <p>Dibuat dengan kebersihan terjamin</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="front-hero-image">
+        <img src="assets/img/Beranda.jpeg" alt="Aneka jajanan pasar">
+    </div>
+</section>
+
+<section class="front-section" id="tentang">
+    <h2>Mengapa Memilih Laris Barokah?</h2>
+    <p>Kami berkomitmen memberikan jajanan pasar terbaik dengan pelayanan yang mudah, cepat, dan terpercaya.</p>
+
+    <div class="front-card-grid">
+        <div class="front-card">
+            <div class="front-card-icon">🎁</div>
+            <h3>Aneka Jajanan Pasar</h3>
+            <p>Beragam pilihan jajanan tradisional seperti klepon, lupis, onde-onde, dadar gulung, dan lainnya.</p>
+        </div>
+
+        <div class="front-card">
+            <div class="front-card-icon">🍲</div>
+            <h3>Bubur Tradisional</h3>
+            <p>Tersedia bubur sumsum, bubur kacang hijau, dan bubur lainnya dengan rasa nikmat.</p>
+        </div>
+
+        <div class="front-card">
+            <div class="front-card-icon">📅</div>
+            <h3>Atur Jadwal Ambil</h3>
+            <p>Pelanggan dapat memilih jadwal pengambilan sesuai waktu yang diinginkan.</p>
+        </div>
+
+        <div class="front-card">
+            <div class="front-card-icon">📄</div>
+            <h3>Laporan Transparan</h3>
+            <p>Admin dapat mengelola pesanan, transaksi, dan laporan keuangan secara jelas.</p>
+        </div>
+    </div>
+</section>
+
+<footer class="front-footer" id="kontak">
+    <div>
+        <h4>📍 Alamat</h4>
+        <p>Jl. Melur No. 123, Pekanbaru, Riau</p>
+    </div>
+
+    <div>
+        <h4>📞 Telepon</h4>
+        <p>0812-3456-7890</p>
+    </div>
+
+    <div>
+        <h4>✉ Email</h4>
+        <p>info@larisbarokah.com</p>
+    </div>
+
+    <div>
+        <h4>🕘 Jam Operasional</h4>
+        <p>Senin - Minggu<br>08.00 - 20.00 WIB</p>
+    </div>
+
+    <div>
+        <h4>Ikuti Kami</h4>
+        <p>Facebook • Instagram • WhatsApp</p>
+    </div>
+</footer>
+
+<div class="front-copyright">
+    © 2026 Laris Barokah. All rights reserved.
+</div>
+<script>
+function toggleMenu() {
+    document.querySelector('.front-menu').classList.toggle('show');
+    document.querySelector('.front-actions').classList.toggle('show');
+}
+</script>
+</body>
+</html>

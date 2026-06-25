@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaksi - Laris Barokah</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="admin-body">
+
+<div class="admin-wrapper">
+    <header class="admin-header">
+        <div class="header-left">
+            <button class="hamburger" onclick="toggleSidebar()" type="button">☰</button>
+            <h1>Sistem Informasi Pemesanan UMKM Laris Barokah</h1>
+        </div>
+        <div class="header-right">
+            <div class="user-icon">👤</div>
+            <span>Admin</span>
+            <span>⌄</span>
+        </div>
+    </header>
+
+    <div class="admin-main">
+        <aside class="sidebar">
+            <a href="dashboard.html">🏠 <span>Dashboard</span></a>
+            <a href="menu.html">☰ <span>Kelola Menu</span></a>
+            <a href="pesanan.html">🛒 <span>Pesanan</span></a>
+            <a href="transaksi.html" class="active">💲 <span>Transaksi</span></a>
+            <a href="laporan.html">📄 <span>Laporan</span></a>
+            <a href="login.html">↪ <span>Logout</span></a>
+        </aside>
+
+        <main class="content">
+            <h2>TRANSAKSI</h2>
+            <p class="subtitle">Catat pembayaran dan kelola transaksi pemesanan.</p>
+
+            <section class="panel">
+                <div class="panel-title">Form Transaksi</div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>ID Pesanan</label>
+                        <select>
+                            <option>-- Pilih ID Pesanan --</option>
+                            <option>PSN-0001</option>
+                            <option>PSN-0002</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Tanggal Bayar</label>
+                        <input type="date">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Metode Bayar</label>
+                        <select>
+                            <option>-- Pilih metode bayar --</option>
+                            <option>Transfer Bank</option>
+                            <option>Tunai</option>
+                            <option>QRIS</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Status Bayar</label>
+                        <select>
+                            <option>-- Pilih status bayar --</option>
+                            <option>Lunas</option>
+                            <option>Pending</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Total Pembayaran (Rp)</label>
+                        <input type="number" placeholder="Masukkan total pembayaran">
+                    </div>
+                </div>
+
+                <div class="center-button">
+                    <button class="btn btn-save">▣ SIMPAN TRANSAKSI</button>
+                </div>
+            </section>
+
+            <section class="panel">
+                <div class="panel-title">Daftar Transaksi</div>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>ID Pesanan</th>
+                            <th>Tanggal Bayar</th>
+                            <th>Metode Bayar</th>
+                            <th>Status Bayar</th>
+                            <th>Total Pembayaran (Rp)</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>PSN-0001</td>
+                            <td>24/05/2026</td>
+                            <td>Transfer Bank</td>
+                            <td><span class="badge success">Lunas</span></td>
+                            <td>150.000</td>
+                            <td>
+                                <button class="mini-btn edit">✎</button>
+                                <button class="mini-btn delete">🗑</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>PSN-0002</td>
+                            <td>25/05/2026</td>
+                            <td>Tunai</td>
+                            <td><span class="badge warning">Pending</span></td>
+                            <td>75.000</td>
+                            <td>
+                                <button class="mini-btn edit">✎</button>
+                                <button class="mini-btn delete">🗑</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+    <footer class="admin-footer">
+        <p>© 2026 Sistem Informasi Pemesanan UMKM Laris Barokah</p>
+        <p>Version 1.0</p>
+    </footer>
+</div>
+<script>
+function toggleSidebar() {
+    document.querySelector(".sidebar")
+        .classList.toggle("show-sidebar");
+}
+</script>
+</body>
+</html>

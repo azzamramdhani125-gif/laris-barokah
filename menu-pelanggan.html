@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Kami - Laris Barokah</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="front-body">
+
+<header class="front-navbar">
+    <div class="front-logo">
+        <div class="front-logo-icon">🍱</div>
+        <div>
+            <h2>Laris Barokah</h2>
+            <p>UMKM Kuliner</p>
+        </div>
+    </div>
+
+    <button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav class="front-menu">
+        <a href="index.html">Beranda</a>
+        <a href="index.html#tentang">Tentang Kami</a>
+        <a href="menu-pelanggan.html" class="active">Menu</a>
+        <a href="cara-pemesanan.html">Cara Pemesanan</a>
+        <a href="index.html#kontak">Kontak</a>
+    </nav>
+
+    <div class="front-actions">
+        <a href="login.html" class="front-btn-outline">👤 Login Admin</a>
+        <a href="cara-pemesanan.html" class="front-btn-green">🛒 Pesan Sekarang</a>
+    </div>
+</header>
+
+<section class="front-menu-hero">
+    <div>
+        <h1>Menu Kami</h1>
+        <p>Berbagai pilihan gorengan dan jajanan pasar tradisional dengan rasa lezat dan harga terjangkau.</p>
+    </div>
+</section>
+
+<main class="front-menu-page">
+
+    <aside class="front-category">
+        <div class="front-category-title">▦ Kategori</div>
+
+        <a href="#" class="active">🍃 Semua Menu</a>
+        <a href="#">🥟 Gorengan</a>
+        <a href="#">🍡 Jajanan Pasar</a>
+        <a href="#">💧 Kue Basah</a>
+        <a href="#">☕ Minuman</a>
+
+        <div class="front-info-box">
+            <h4>ⓘ Informasi</h4>
+            <p>✓ Semua menu dibuat fresh setiap hari</p>
+            <p>✓ Tanpa bahan pengawet</p>
+            <p>✓ Pesanan jumlah banyak bisa hubungi kami</p>
+        </div>
+
+        <div class="front-order-box">
+            <h4>Pesan Lebih Mudah!</h4>
+            <p>Pilih menu favoritmu dan pesan sekarang juga.</p>
+            <a href="cara-pemesanan.html">🛒 Pesan Sekarang</a>
+        </div>
+    </aside>
+
+    <section class="front-products">
+
+        <div class="front-product-top">
+            <div class="front-search">🔍 <input type="text" placeholder="Cari menu..."></div>
+
+            <div class="front-sort">
+                <span>Urutkan</span>
+                <select>
+                    <option>Nama (A - Z)</option>
+                    <option>Harga Termurah</option>
+                    <option>Harga Tertinggi</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="front-product-section">
+            <div class="front-product-heading">
+                <h2>🥟 Gorengan</h2>
+                <a href="#">Lihat semua →</a>
+            </div>
+
+            <div class="front-product-grid">
+                <div class="product-card">
+                    <img src="assets/img/tempe.jpg" alt="Tempe Mendoan">
+                    <div class="product-info">
+                        <h3>Tempe Mendoan</h3>
+                        <p>Rp 1.500</p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="assets/img/bakwan.jpg" alt="Bakwan Sayur">
+                    <div class="product-info">
+                        <h3>Bakwan Sayur</h3>
+                        <p>Rp 1.500</p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="assets/img/tahu.jpg" alt="Tahu Isi">
+                    <div class="product-info">
+                        <h3>Tahu Isi</h3>
+                        <p>Rp 2.000</p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="assets/img/risoles.jpg" alt="Risoles">
+                    <div class="product-info">
+                        <h3>Risoles</h3>
+                        <p>Rp 3.000</p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="assets/img/pisang.jpg" alt="Pisang Goreng">
+                    <div class="product-info">
+                        <h3>Pisang Goreng</h3>
+                        <p>Rp 2.000</p>
+                        <button>+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="front-product-section">
+            <div class="front-product-heading">
+                <h2>🍡 Jajanan Pasar</h2>
+                <a href="#">Lihat semua →</a>
+            </div>
+
+            <div class="front-product-grid">
+                <div class="product-card">
+                    <img src="assets/img/lupis.jpg" alt="Kue Lupis">
+                    <div class="product-info">
+                        <h3>Kue Lupis</h3>
+                        <p>Rp 1.500</p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="assets/img/putu.jpg" alt="Kue Putu">
+                    <div class="product-info">
+                        <h3>Kue Putu</h3>
+                        <p>Rp 1.500</p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="assets/img/dadar.jpg" alt="Dadar Gulung">
+                    <div class="product-info">
+                        <h3>Dadar Gulung</h3>
+                        <p>Rp 2.000</p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="assets/img/klepon.jpg" alt="Klepon">
+                    <div class="product-info">
+                        <h3>Klepon</h3>
+                        <p>Rp 2.000</p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="assets/img/lapis.jpg" alt="Kue Lapis">
+                    <div class="product-info">
+                        <h3>Kue Lapis</h3>
+                        <p>Rp 1.800</p>
+                        <button>+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="front-benefit-bar">
+            <div>🍃 <strong>Bahan Segar</strong><p>Dipilih setiap hari</p></div>
+            <div>⏱ <strong>Dibuat Setiap Hari</strong><p>Selalu fresh dan nikmat</p></div>
+            <div>🛡 <strong>Higienis</strong><p>Proses bersih dan terjaga</p></div>
+            <div>♡ <strong>Harga Terjangkau</strong><p>Kualitas baik, harga bersahabat</p></div>
+        </div>
+
+    </section>
+</main>
+<script>
+function toggleMenu() {
+    document.querySelector('.front-menu').classList.toggle('show');
+    document.querySelector('.front-actions').classList.toggle('show');
+}
+</script>
+</body>
+</html>

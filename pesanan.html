@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesanan - Laris Barokah</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="admin-body">
+
+<div class="admin-wrapper">
+    <header class="admin-header">
+        <div class="header-left">
+            <button class="hamburger" onclick="toggleSidebar()" type="button">☰</button>
+            <h1>Sistem Informasi Pemesanan UMKM Laris Barokah</h1>
+        </div>
+        <div class="header-right">
+            <div class="user-icon">👤</div>
+            <span>Admin</span>
+            <span>⌄</span>
+        </div>
+    </header>
+
+    <div class="admin-main">
+        <aside class="sidebar">
+            <a href="dashboard.html">🏠 <span>Dashboard</span></a>
+            <a href="menu.html">☰ <span>Kelola Menu</span></a>
+            <a href="pesanan.html" class="active">🛒 <span>Pesanan</span></a>
+            <a href="transaksi.html">💲 <span>Transaksi</span></a>
+            <a href="laporan.html">📄 <span>Laporan</span></a>
+            <a href="login.html">↪ <span>Logout</span></a>
+        </aside>
+
+        <main class="content">
+            <h2>PEMESANAN</h2>
+            <p class="subtitle">Isi data pemesanan dengan lengkap.</p>
+
+            <section class="panel">
+                <div class="panel-title">Form Pemesanan</div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Nama Pelanggan</label>
+                        <input type="text" placeholder="Masukkan nama pelanggan">
+                    </div>
+
+                    <div class="form-group">
+                        <label>No Telepon</label>
+                        <input type="text" placeholder="Masukkan nomor telepon">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Pilih Menu</label>
+                        <select>
+                            <option>-- Pilih menu --</option>
+                            <option>Nasi Goreng</option>
+                            <option>Es Teh</option>
+                            <option>Klepon</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Jumlah Pesanan</label>
+                        <input type="number" placeholder="Masukkan jumlah pesanan">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Jadwal Ambil</label>
+                        <input type="text" placeholder="Pilih tanggal dan waktu">
+                    </div>
+
+                    <div class="form-group full">
+                        <label>Catatan (Opsional)</label>
+                        <textarea placeholder="Masukkan catatan tambahan (opsional)"></textarea>
+                    </div>
+                </div>
+
+                <div class="center-button">
+                    <button class="btn btn-save">➤ PESAN SEKARANG</button>
+                </div>
+            </section>
+
+            <div class="info-box">
+                <strong>ℹ</strong>
+                <span>Pastikan semua data sudah benar sebelum melakukan pemesanan.</span>
+            </div>
+        </main>
+    </div>
+
+    <footer class="admin-footer">
+        <p>© 2026 Sistem Informasi Pemesanan UMKM Laris Barokah</p>
+        <p>Version 1.0</p>
+    </footer>
+</div>
+<script>
+function toggleSidebar() {
+    document.querySelector(".sidebar")
+        .classList.toggle("show-sidebar");
+}
+</script>
+</body>
+</html>
